@@ -300,6 +300,7 @@ https://www.corelan.be/index.php/2013/02/26/root-cause-analysis-memory-corruptio
 [zzuf](https://github.com/samhocevar/zzuf) - A transparent application input fuzzer. It works by intercepting file operations and changing random bits in the program's input.
 
 [radamsa](https://github.com/aoh/radamsa) - A general purpose fuzzer and test case generator.
+n[Glitch (Baudrillard Suite)](https://github.com/bad-antics/baudrillard-suite/tree/main/glitch) - Reality corruption fuzzing engine with 7 mutation strategies (BitFlip, ByteOverwrite, IntegerBoundary, FormatString, LengthCorruption, Truncation, Duplication). Python-based with CLI for file fuzzing and binary testing.
 
 [binspector](https://github.com/binspector/binspector) - A binary format analysis and fuzzing tool
 
