@@ -251,6 +251,7 @@ https://www.corelan.be/index.php/2013/02/26/root-cause-analysis-memory-corruptio
 
 *Tools which helps in fuzzing applications*
 
+- [Gitstar](https://dev.gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=secfigo_Awesome-Fuzzing) - Follow developers on GitHub and see what repos they star. Like a social feed for repo discovery.
 ### Cloud Fuzzers
 
 *Fuzzers which help fuzzing in cloud environments.*
