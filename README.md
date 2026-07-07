@@ -13,6 +13,7 @@ A curated list of fuzzing resources ( Books, courses - free and paid, videos, to
   + [Conference talks and tutorials](#conference-talks-and-tutorials)
 - [Tutorials and Blogs](#tutorials-and-blogs)
 - [Tools](#tools)
+  + [AI-Assisted Fuzzing](#ai-assisted-fuzzing)
   + [Cloud Fuzzers](#cloud-fuzzers)
   + [File Format Fuzzers](#file-format-fuzzers)
   + [Network Protocol Fuzzers](#network-protocol-fuzzers)
@@ -250,6 +251,18 @@ https://www.corelan.be/index.php/2013/02/26/root-cause-analysis-memory-corruptio
 ## Tools
 
 *Tools which helps in fuzzing applications*
+
+### AI-Assisted Fuzzing
+
+*LLM-driven fuzz target generation, harness repair, and vulnerability discovery.*
+
+[oss-fuzz-gen](https://github.com/google/oss-fuzz-gen) - Google's LLM-based framework that generates and repairs fuzz targets automatically; found CVE-2024-9143, a ~20-year-old OpenSSL bug, this way.
+
+[Atlantis](https://github.com/Team-Atlanta/aixcc-afc-atlantis) - 1st place, DARPA AIxCC 2025 finals: an autonomous cyber-reasoning system combining LLM agents with traditional fuzzing/analysis pipelines.
+
+[Buttercup](https://github.com/trailofbits/buttercup) - 2nd place, DARPA AIxCC 2025 finals, from Trail of Bits.
+
+[baby-naptime](https://github.com/faizann24/baby-naptime) - Open reimplementation of Google Project Zero's "Naptime"/Big Sleep technique for LLM-assisted vulnerability discovery.
 
 ### Cloud Fuzzers
 
