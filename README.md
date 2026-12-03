@@ -381,6 +381,8 @@ https://www.corelan.be/index.php/2013/02/26/root-cause-analysis-memory-corruptio
 
 [fast-check](https://fast-check.dev/) - A fuzzer tool written in TypeScript and designed to run un-expected inputs against JavaScript code.
 
+[Daedalus Fuzzer](https://github.com/daedalus/fuzzer) - Information-dense, coverage-guided binary fuzzer (lots of experimental features).
+
 ### Taint Analysis
 *How user input affects the execution*
 
