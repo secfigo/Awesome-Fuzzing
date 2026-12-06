@@ -451,6 +451,8 @@ https://www.ee.oulu.fi/research/ouspg/Fuzzers
 
 [strace](https://sourceforge.net/projects/strace/) - Intercepts system calls
 
+[osv-supply-chain-vulnerabilities-mcp](https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp) - Zero-key MCP server for querying OSV open-source vulnerability and supply-chain advisories.
+
 
 ## Vulnerable Applications
 
